@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sign up – LevelUp Learn</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="auth-container card">
+      <div class="auth-title">Create your learner</div>
+      <div class="auth-subtitle">
+        Choose your skill level, avatar, and start earning coins.
+      </div>
+      <form id="signup-form">
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" required />
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" required minlength="6" />
+        </div>
+        <div class="form-group">
+          <label for="skill">Skill level</label>
+          <select id="skill" required>
+            <option value="Beginner">Beginner</option>
+            <option value="Intermediate">Intermediate</option>
+            <option value="Expert">Expert</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Choose avatar</label>
+          <div class="avatar-grid" id="avatar-grid">
+            <div class="avatar-option" data-avatar="gamer">Gamer</div>
+            <div class="avatar-option" data-avatar="student">Student</div>
+            <div class="avatar-option" data-avatar="robot">Robot</div>
+            <div class="avatar-option" data-avatar="wizard">Wizard</div>
+            <div class="avatar-option" data-avatar="explorer">Explorer</div>
+          </div>
+        </div>
+        <button class="btn" type="submit">Sign up</button>
+        <div class="error-msg" id="signup-error"></div>
+      </form>
+      <div style="margin-top:16px; font-size:13px; text-align:center;">
+        Already have an account?
+        <a href="login.html">Login</a>
+      </div>
+    </div>
+    <script src="js/auth.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Profile & Settings – LevelUp Learn</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="sidebar">
+        <div class="logo">LevelUp Learn</div>
+        <nav class="nav">
+          <a href="house.html">House</a>
+          <a href="shop.html">Shop</a>
+          <a href="quiz.html">Quizzes</a>
+          <a href="leaderboard.html">Leaderboard</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="profile.html" class="active">Profile</a>
+        </nav>
+        <div class="sidebar-footer">
+          <a href="#" id="logout-link">Logout</a>
+        </div>
+      </div>
+      <main class="main">
+        <div class="top-bar">
+          <div class="pill">
+            <span>Coins</span>
+            <span class="value" id="coins-pill">0</span>
+          </div>
+          <div class="pill">
+            <span id="user-pill-name">Player</span>
+            <span>|</span>
+            <span id="user-pill-skill">Beginner</span>
+          </div>
+        </div>
+        <section class="profile-layout">
+          <div class="card">
+            <div class="card-title">Profile</div>
+            <div class="card-subtitle">Your avatar, house, and stats in one place.</div>
+            <div style="display:flex; align-items:center; gap:14px; margin-top:10px;">
+              <div class="avatar-circle" id="profile-avatar-circle">AV</div>
+              <div>
+                <div id="profile-username" style="font-weight:600;">Username</div>
+                <div style="font-size:12px; color:#a4b1ff;">
+                  Skill: <span id="profile-skill">Beginner</span>
+                </div>
+              </div>
+            </div>
+            <div style="margin-top:16px; font-size:13px;">
+              <div>House style: <span id="profile-house">None selected</span></div>
+              <div>Battle wins: <span id="profile-wins">0</span></div>
+              <div>Quizzes completed: <span id="profile-quizzes">0</span></div>
+              <div>Total coins earned: <span id="profile-total-coins">0</span></div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-title">Settings</div>
+            <div class="card-subtitle">
+              Change your avatar and skill level.
+            </div>
+            <div class="settings-grid">
+              <div>
+                <div class="form-group">
+                  <label>Avatar</label>
+                  <div class="avatar-grid" id="settings-avatar-grid">
+                    <div class="avatar-option" data-avatar="gamer">Gamer</div>
+                    <div class="avatar-option" data-avatar="student">Student</div>
+                    <div class="avatar-option" data-avatar="robot">Robot</div>
+                    <div class="avatar-option" data-avatar="wizard">Wizard</div>
+                    <div class="avatar-option" data-avatar="explorer">Explorer</div>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <div class="form-group">
+                  <label for="settings-skill">Skill level</label>
+                  <select id="settings-skill">
+                    <option value="Beginner">Beginner</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Expert">Expert</option>
+                  </select>
+                </div>
+                <button class="btn" id="save-settings-btn">Save</button>
+                <div class="success-msg" id="settings-success"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="js/auth.js"></script>
+    <script src="js/profile.js"></script>
+  </body>
+</html>
+

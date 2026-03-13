@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login – LevelUp Learn</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="auth-container card">
+      <div class="auth-title">Welcome back</div>
+      <div class="auth-subtitle">
+        Login to enter your virtual house and continue learning.
+      </div>
+      <form id="login-form">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" required />
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" required />
+        </div>
+        <button class="btn" type="submit">Login</button>
+        <div class="error-msg" id="login-error"></div>
+      </form>
+      <div style="margin-top:16px; font-size:13px; text-align:center;">
+        No account yet?
+        <a href="signup.html">Create one</a>
+      </div>
+    </div>
+    <script src="js/auth.js"></script>
+  </body>
+</html>
+

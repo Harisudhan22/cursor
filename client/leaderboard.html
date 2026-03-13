@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Leaderboard – LevelUp Learn</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="sidebar">
+        <div class="logo">LevelUp Learn</div>
+        <nav class="nav">
+          <a href="house.html">House</a>
+          <a href="shop.html">Shop</a>
+          <a href="quiz.html">Quizzes</a>
+          <a href="leaderboard.html" class="active">Leaderboard</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="profile.html">Profile</a>
+        </nav>
+        <div class="sidebar-footer">
+          <a href="#" id="logout-link">Logout</a>
+        </div>
+      </div>
+      <main class="main">
+        <div class="top-bar">
+          <div class="pill">
+            <span>Coins</span>
+            <span class="value" id="coins-pill">0</span>
+          </div>
+          <div class="pill">
+            <span id="user-pill-name">Player</span>
+            <span>|</span>
+            <span id="user-pill-skill">Beginner</span>
+          </div>
+        </div>
+        <section class="card">
+          <div class="card-title">Global leaderboard</div>
+          <div class="card-subtitle">
+            See who has the most coins, most wins, and who&rsquo;s learning the most.
+          </div>
+          <div class="leaderboard-columns">
+            <div>
+              <div class="tag gold">Most coins</div>
+              <div class="leaderboard-list" id="lb-coins"></div>
+            </div>
+            <div>
+              <div class="tag gold">Most battle wins</div>
+              <div class="leaderboard-list" id="lb-wins"></div>
+            </div>
+            <div>
+              <div class="tag gold">Top learners</div>
+              <div class="leaderboard-list" id="lb-learners"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="js/auth.js"></script>
+    <script src="js/leaderboard.js"></script>
+  </body>
+</html>
+

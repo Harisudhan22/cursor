@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Your House – LevelUp Learn</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="sidebar">
+        <div class="logo">LevelUp Learn</div>
+        <nav class="nav">
+          <a href="house.html" class="active">House</a>
+          <a href="shop.html">Shop</a>
+          <a href="quiz.html">Quizzes</a>
+          <a href="leaderboard.html">Leaderboard</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="profile.html">Profile</a>
+        </nav>
+        <div class="sidebar-footer">
+          <a href="#" id="logout-link">Logout</a>
+        </div>
+      </div>
+      <main class="main">
+        <div class="top-bar">
+          <div>
+            <div class="pill">
+              <span>Coins</span>
+              <span class="value" id="coins-pill">0</span>
+            </div>
+          </div>
+          <div class="pill">
+            <span id="user-pill-name">Player</span>
+            <span>|</span>
+            <span id="user-pill-skill">Beginner</span>
+          </div>
+        </div>
+        <section class="house-layout">
+          <div class="card">
+            <div class="card-title">Your house</div>
+            <div class="card-subtitle">
+              Welcome back! This is your main hub. Complete quizzes, earn coins, and decorate your space.
+            </div>
+            <div class="house-scene" id="house-scene">
+              <div class="house-bg-label" id="house-type-label">
+                Choose a house to get started
+              </div>
+              <div class="house-items-layer" id="house-items-layer"></div>
+              <div class="avatar-character" id="avatar-character">
+                You
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-title">House setup</div>
+            <div class="card-subtitle">
+              Pick your house style and invite friends to visit.
+            </div>
+            <div class="form-group">
+              <label>Select house style</label>
+              <div class="house-selection-grid" id="house-selection-grid">
+                <div class="house-type-card" data-house="Modern House">Modern House</div>
+                <div class="house-type-card" data-house="Wooden Cabin">Wooden Cabin</div>
+                <div class="house-type-card" data-house="Futuristic House">Futuristic House</div>
+                <div class="house-type-card" data-house="Fantasy Castle">Fantasy Castle</div>
+              </div>
+            </div>
+            <button class="btn" id="save-house-btn">Save house style</button>
+            <div class="success-msg" id="house-success"></div>
+            <hr style="border:none;border-top:1px solid rgba(255,255,255,0.05); margin:16px 0;" />
+            <div class="form-group">
+              <label>Visit a friend&rsquo;s house</label>
+              <input type="text" id="friend-search" placeholder="Search by username" />
+            </div>
+            <div id="friend-search-results" style="max-height:150px; overflow:auto; font-size:13px;"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="js/auth.js"></script>
+    <script src="js/house.js"></script>
+  </body>
+</html>
+
